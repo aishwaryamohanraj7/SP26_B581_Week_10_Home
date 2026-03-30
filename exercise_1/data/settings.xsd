@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <xs:element name="settings">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="language" type="xs:string" default="English"/>
+                <xs:element name="country" type="xs:string" fixed="USA"/>
+                <xs:element name="timezone" type="xs:string" default="UTC"/>
+                <xs:element name="theme">
+                    <xs:simpleType>
+                        <xs:restriction base="xs:string">
+                            <xs:enumeration value="light"/>
+                            <xs:enumeration value="dark"/>
+                        </xs:restriction>
+                    </xs:simpleType>
+                </xs:element>
+                <xs:element name="notifications" type="xs:boolean" default="true"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>

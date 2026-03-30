@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<person xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="username.xsd">
+
+    <username>Rambo</username>
+    <gender>Male</gender>
+    <age>27</age>
+
+</person>

@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<HealthcareRecord xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                  xsi:noNamespaceSchemaLocation="healthcare.xsd">
+
+    <PatientID>P1007</PatientID>
+    <PatientName>Aishwarya Mohanraj</PatientName>
+    <Age>27</Age>
+    <Gender>Female</Gender>
+    <Diagnosis>Fever</Diagnosis>
+    <AdmissionDate>2026-02-24</AdmissionDate>
+    <DischargeDate>2026-02-27</DischargeDate>
+    <DoctorAssigned>Dr.Rob Makamishi</DoctorAssigned>
+
+</HealthcareRecord>

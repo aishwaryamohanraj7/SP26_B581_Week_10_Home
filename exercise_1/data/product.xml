@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<product xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="product.xsd"
+         id="101"
+         category="electronics"
+         currency="USD">
+
+    <name>airpods pro</name>
+    <price>299.99</price>
+    <quantity>47</quantity>
+    <available>true</available>
+    <releaseDate>2025-05-10</releaseDate>
+    <releaseTime>07:43:00</releaseTime>
+
+</product>

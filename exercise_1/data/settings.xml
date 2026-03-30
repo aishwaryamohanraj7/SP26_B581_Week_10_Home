@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<settings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="settings.xsd">
+
+    <language>English</language>
+    <country>USA</country>
+    <timezone>UTC</timezone>
+    <theme>dark</theme>
+    <notifications>true</notifications>
+
+</settings>

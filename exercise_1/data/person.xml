@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<person xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="person.xsd">
+
+    <name>maddy</name>
+    <age>28</age>
+    <birthdate>1997-11-22</birthdate>
+    <gender>Male</gender>
+
+    <email>maddy@gmail.com</email>
+    <phone>2265461421</phone>
+
+    <address>
+        <street>East 11 Street</street>
+        <city>Indianapolis</city>
+        <state>Indiana</state>
+        <postalCode>46202</postalCode>
+        <country>USA</country>
+    </address>
+
+    <occupation>urban designer</occupation>
+
+</person>

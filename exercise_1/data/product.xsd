@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="product">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="name" type="xs:string"/>
+                <xs:element name="price" type="xs:decimal"/>
+                <xs:element name="quantity" type="xs:integer"/>
+                <xs:element name="available" type="xs:boolean"/>
+                <xs:element name="releaseDate" type="xs:date"/>
+                <xs:element name="releaseTime" type="xs:time"/>
+            </xs:sequence>
+
+            <!-- Attributes for the product -->
+            <xs:attribute name="currency" type="xs:string" default="USD" use="optional"/>
+            <xs:attribute name="category" type="xs:string" fixed="electronics" use="required"/>
+            <xs:attribute name="id" type="xs:integer" use="required"/>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>
