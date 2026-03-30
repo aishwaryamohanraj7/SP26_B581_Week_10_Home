@@ -30,11 +30,11 @@ for xml_file, xsd_file in files_to_validate:
 
         # Validate
         if schema.validate(xml_doc):
-            print(f"✅ {xml_file} is valid.")
+            print(f" {xml_file} is valid.")
         else:
-            print(f"❌ {xml_file} is invalid:")
+            print(f"{xml_file} is invalid:")
             for error in schema.error_log:
                 print(f"   - {error.message}")
 
     except Exception as e:
-        print(f"⚠️ Error processing {xml_file}: {e}")
+        print(f" Error processing {xml_file}: {e}")
